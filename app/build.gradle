@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'cc.minis.volumekeyguard'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'cc.minis.volumekeyguard'
+        minSdk 31
+        targetSdk 35
+        versionCode 7
+        versionName '1.0.7'
+    }
+}

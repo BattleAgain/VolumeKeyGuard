@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">音量键守卫</string>
+    <string name="accessibility_label">音量键守卫</string>
+    <string name="accessibility_description">拦截实体音量加减键，防止损坏按键误触。不会阻止系统设置或音量面板调节音量。</string>
+</resources>
