@@ -10,7 +10,7 @@
 - 悬浮窗权限授权后自动开启悬浮窗保活。
 - 实体音量键被拦截时，悬浮窗会轻微闪烁反馈。
 - 针对坏键高频抖动做了节流和低耗动画优化。
-- 目标兼容 Android 12-16 / MagicOS。
+- 目标兼容 Android 6-16；Android 6-11 属于特殊向下兼容构建，主线正常版仍面向 Android 12-16 / MagicOS。
 
 ## 下载
 
@@ -19,7 +19,15 @@
 - GitHub Release：见本仓库 Releases。
 - 国内备用下载：<https://yh.cloudpix.cn/s/vegU0X>
 
-当前 APK：`releases/VolumeKeyGuard_1.0.7.apk`
+当前 Android 6-16 兼容版 APK：`releases/VolumeKeyGuard_1.0.7_android-6-16.apk`
+
+```text
+versionName: 1.0.7
+versionCode: 7
+SHA256: cdc0104c61a13a19aad4bcf082b61273226926bb133abbc46f7742c3d5b0023b
+```
+
+主线 Android 12-16 正常版 APK：`releases/VolumeKeyGuard_1.0.7.apk`
 
 ```text
 versionName: 1.0.7
