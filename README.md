@@ -14,10 +14,8 @@
 
 ## 下载
 
-- Cloudflare 下载页：<https://volume.tmlgbd.cc.cd/>
-- 主域备用下载页：<https://tmlgbd.cc.cd/volume>
-- GitHub Release：见本仓库 Releases。
-- 国内备用下载：<https://yh.cloudpix.cn/s/vegU0X>
+- 国内下载：<https://yh.cloudpix.cn/s/mc04Hy>
+- GitHub 直链：<https://github.com/BattleAgain/VolumeKeyGuard/raw/android-6-16/releases/VolumeKeyGuard_1.0.7_android-6-16.apk>
 
 当前 Android 6-16 兼容版 APK：`releases/VolumeKeyGuard_1.0.7_android-6-16.apk`
 
@@ -25,14 +23,6 @@
 versionName: 1.0.7
 versionCode: 7
 SHA256: cdc0104c61a13a19aad4bcf082b61273226926bb133abbc46f7742c3d5b0023b
-```
-
-主线 Android 12-16 正常版 APK：`releases/VolumeKeyGuard_1.0.7.apk`
-
-```text
-versionName: 1.0.7
-versionCode: 7
-SHA256: 7ce8e87a65cbad4e48e6d3f50347dd821eed0fa18a782e7d1f4e7d6072d6d4a7
 ```
 
 ## 使用说明
