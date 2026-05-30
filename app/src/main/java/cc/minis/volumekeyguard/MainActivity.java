@@ -94,7 +94,7 @@ public class MainActivity extends Activity {
                 if (!Settings.canDrawOverlays(this)) {
                     Toast.makeText(this, "请授予悬浮窗权限", Toast.LENGTH_LONG).show();
                     startActivity(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:" + getPackageName())));
-                } else startService(new Intent(this, FloatingGuardService.class));
+                } else startFgService(new Intent(this, FloatingGuardService.class));
             } else stopService(new Intent(this, FloatingGuardService.class));
             refresh();
         });
@@ -158,13 +158,21 @@ public class MainActivity extends Activity {
         blockSwitch.setChecked(Prefs.blockVolume(this) && acc);
         floatSwitch.setChecked(Prefs.floating(this));
         syncing = false;
-        if (Prefs.floating(this) && overlay) startService(new Intent(this, FloatingGuardService.class));
+        if (Prefs.floating(this) && overlay) startFgService(new Intent(this, FloatingGuardService.class));
         status.setText("状态：无障碍=" + (acc ? "已开启" : "未开启") + "；悬浮窗=" + (overlay ? "已授权" : "未授权") + "；实体音量键=" + (Prefs.blockVolume(this) && acc ? "已禁用" : "未接管"));
+    }
+
+    private void startFgService(Intent intent) {
+        if (Build.VERSION.SDK_INT >= 26) {
+            startForegroundService(intent);
+        } else {
+            startService(intent);
+        }
     }
 
     private void requestIgnoreBatteryOptimization() {
         PowerManager pm = (PowerManager) getSystemService(POWER_SERVICE);
-        if (Build.VERSION.SDK_INT >= 23 && pm != null && !pm.isIgnoringBatteryOptimizations(getPackageName())) {
+        if (pm != null && !pm.isIgnoringBatteryOptimizations(getPackageName())) {
             try {
                 Intent i = new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS);
                 i.setData(Uri.parse("package:" + getPackageName()));
