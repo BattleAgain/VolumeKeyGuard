@@ -17,6 +17,7 @@
 - Cloudflare 下载页：<https://volume.tmlgbd.cc.cd/>
 - 主域备用下载页：<https://tmlgbd.cc.cd/volume>
 - GitHub Release：见本仓库 Releases。
+- 国内备用下载：<https://yh.cloudpix.cn/s/vegU0X>
 
 当前 APK：`releases/VolumeKeyGuard_1.0.7.apk`
 
